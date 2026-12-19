@@ -22,7 +22,9 @@ A Gradio-based AI data analyst adapted from the original Google Colab notebook.
 - AutoML classification and regression with three candidate models
 - Model explainability using permutation importance
 - Agent session memory
-
+  
+##GIVE A TRY
+https://huggingface.co/spaces/Klaus22/AI_data_analyst
 ## Hardware
 
 This Space is configured for Hugging Face ZeroGPU. ZeroGPU access for hosting requires an eligible Hugging Face account. Free personal accounts must be in good standing, have a verified email address, and be at least 30 days old. Free accounts can host up to two ZeroGPU Spaces.
