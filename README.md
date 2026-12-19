@@ -1,5 +1,6 @@
 ---
 title: AI Data Analyst Agent
+GIVE A TRY:https://huggingface.co/spaces/Klaus22/AI_data_analyst
 emoji: 📊
 colorFrom: blue
 colorTo: indigo
