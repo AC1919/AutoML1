@@ -1,0 +1,9 @@
+
+transformers
+accelerate
+pandas
+numpy
+matplotlib
+scikit-learn
+openpyxl
+xlrd
